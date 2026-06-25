@@ -1,0 +1,25 @@
+@import "./base.css";
+
+* {
+  color: white;
+}
+
+*,
+body {
+  font-size: 12px;
+}
+
+@font-face {
+  font-family: "geometos";
+  src: url("./font/geometos.woff");
+  font-weight: 600;
+  font-style: normal;
+}
+@font-face {
+  font-family: "Helvetica";
+  src: url("./font/Helvetica.woff");
+  font-weight: 600;
+  font-style: normal;
+}
+
+
